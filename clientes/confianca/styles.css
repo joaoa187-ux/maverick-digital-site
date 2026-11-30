@@ -231,3 +231,22 @@ html.has-reveal .service-card[data-reveal]:nth-of-type(4){transition-delay:.18s}
 @media(prefers-reduced-motion:reduce){
   .nav-contact,.service-link,.button,.location-map-button,.text-link{transition:none!important}
 }
+
+
+/* Preserve label sizing now that actions use contextual SVG icons. */
+.button .button-label{font-size:inherit;letter-spacing:inherit;line-height:inherit}
+.location-map-button>span{font-size:inherit}
+
+/* Service cards keep their existing geometry; only their own emblem responds. */
+@media (hover:hover) and (pointer:fine){
+  .service-card,.service-card:hover,.featured-service:hover{
+    transform:none!important;
+    box-shadow:none!important;
+  }
+}
+@media (hover:none) and (pointer:coarse){
+  .service-card,.service-card.is-touch-active,.featured-service.is-touch-active{
+    transform:none!important;
+    box-shadow:none!important;
+  }
+}
