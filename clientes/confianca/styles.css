@@ -250,3 +250,5 @@ html.has-reveal .service-card[data-reveal]:nth-of-type(4){transition-delay:.18s}
     box-shadow:none!important;
   }
 }
+
+.button-icon.whatsapp-button-icon{fill:currentColor;stroke:none;}
