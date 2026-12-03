@@ -237,3 +237,193 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
   .footer-positioning p,.footer-contact p{max-width:360px}
   .footer-bottom{grid-column:auto;align-items:flex-start;flex-direction:column;gap:9px;margin-top:2px}
 }
+
+
+/* Acoes de WhatsApp e icones contextuais — refinamento de conversao Maverick */
+.service-card{
+  display:flex;
+  flex-direction:column;
+}
+.service-card .card-link{
+  margin-top:auto;
+  align-self:flex-start;
+}
+.service-icon{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+.service-icon svg{
+  display:block;
+  width:34px;
+  height:34px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.65;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.service-icon-whatsapp{
+  color:#25D366;
+  filter:drop-shadow(0 0 12px rgba(37,211,102,.15));
+}
+.service-icon-whatsapp svg{
+  width:35px;
+  height:35px;
+}
+.service-icon-whatsapp .whatsapp-service-mark{
+  fill:currentColor;
+  stroke:none;
+}
+.whatsapp-icon{
+  display:inline-block;
+  flex:0 0 auto;
+  width:19px;
+  height:19px;
+  fill:currentColor;
+  color:#25D366;
+}
+.chat-icon,.mail-icon{
+  display:inline-block;
+  flex:0 0 auto;
+  width:18px;
+  height:18px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.button-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  background:#25D366;
+  color:#052b1a;
+  border:1px solid #25D366;
+  box-shadow:0 10px 28px rgba(37,211,102,.16);
+  font-weight:800;
+}
+.button-whatsapp .whatsapp-icon{
+  width:20px;
+  height:20px;
+  color:#052b1a;
+}
+.button-whatsapp:hover{
+  background:#1fbd5b;
+  border-color:#1fbd5b;
+  color:#041f14;
+  transform:translateY(-2px);
+  box-shadow:0 13px 30px rgba(37,211,102,.22);
+}
+.nav-cta-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border-color:rgba(37,211,102,.55);
+  color:#eafff1;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.nav-cta-whatsapp .whatsapp-icon{
+  width:17px;
+  height:17px;
+  color:#25D366;
+}
+.nav-cta-whatsapp:hover{
+  background:rgba(37,211,102,.1);
+  border-color:#25D366;
+  color:#fff;
+}
+.card-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  width:fit-content;
+  max-width:100%;
+  min-height:44px;
+  padding:9px 11px;
+  border:1px solid rgba(37,211,102,.36);
+  border-radius:6px;
+  background:rgba(37,211,102,.055);
+  color:#e7f8ee;
+  font-size:11px;
+  line-height:1.35;
+  text-decoration:none;
+  transition:background .2s,border-color .2s,color .2s,transform .2s;
+}
+.card-link .whatsapp-icon{
+  width:18px;
+  height:18px;
+  color:#25D366;
+}
+.card-link:hover{
+  background:#25D366;
+  border-color:#25D366;
+  color:#052b1a;
+  transform:translateY(-2px);
+}
+.card-link:hover .whatsapp-icon{
+  color:#052b1a;
+}
+.card-link:focus-visible,.button-whatsapp:focus-visible,.nav-cta-whatsapp:focus-visible{
+  outline:2px solid #25D366;
+  outline-offset:4px;
+}
+.text-link-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  min-height:44px;
+}
+.text-link-whatsapp .whatsapp-icon{
+  width:18px;
+  height:18px;
+  color:#25D366;
+}
+.contact-email{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.contact-email .mail-icon{
+  width:16px;
+  height:16px;
+  color:#71dce9;
+}
+.footer-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+}
+.footer-cta .chat-icon{
+  width:17px;
+  height:17px;
+  color:var(--cyan);
+}
+@media(max-width:680px){
+  .hero-whatsapp{
+    min-height:50px;
+    width:100%;
+    max-width:100%;
+    justify-content:center;
+  }
+  .hero-actions{
+    width:100%;
+  }
+  .service-card .card-link{
+    width:fit-content;
+    max-width:100%;
+  }
+  .card-link{
+    font-size:11px;
+    min-height:44px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .button-whatsapp,.card-link,.nav-cta-whatsapp{
+    transition:none!important;
+  }
+}
