@@ -427,3 +427,60 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
     transition:none!important;
   }
 }
+
+
+/* Acessibilidade e hierarquia visual — CTAs WhatsApp e interação do FAQ */
+.button-whatsapp > span {
+  color: #052b1a;
+  margin-left: 0;
+}
+
+.button-whatsapp:hover > span {
+  color: #041f14;
+}
+
+.button-whatsapp .whatsapp-icon {
+  color: #052b1a;
+}
+
+/* Quando o card está em hover, texto e ícone acompanham o fundo verde */
+.card-link:hover > span {
+  color: #052b1a;
+}
+
+.card-link:hover .whatsapp-icon {
+  color: #052b1a;
+}
+
+/* Interação discreta: destaca a pergunta sem abrir o conteúdo */
+.faq-item summary {
+  border-radius: 6px;
+  transition:
+    color .2s ease,
+    background-color .2s ease,
+    padding-left .2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .faq-item summary:hover {
+    color: #ffffff;
+    background-color: rgba(0, 216, 233, .07);
+    padding-left: 12px;
+  }
+
+  .faq-item summary:hover::after {
+    color: #ffffff;
+    scale: 1.08;
+  }
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item summary {
+    transition: none;
+  }
+}
